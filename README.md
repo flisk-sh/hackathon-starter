@@ -6,6 +6,10 @@ Hackathon Starter
 
 **Live Demo**: [Link](https://hackathon-starter-1.ydftech.com)
 
+[![Deploy to Flisk Ship](https://ship.flisk.si/button.svg)](https://ship.flisk.si/?repo=flisk-sh/hackathon-starter)
+
+Flisk Ship puts this repo on a public URL with its own MongoDB, so there is nothing to install. Sign-in with Google, GitHub and the other providers still needs your API keys, added in the project's Secrets tab.
+
 Jump to [What's new?](https://github.com/sahat/hackathon-starter/blob/master/CHANGELOG.md)
 
 A boilerplate for **Node.js** web applications.

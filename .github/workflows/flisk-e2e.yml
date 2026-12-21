@@ -28,7 +28,7 @@ jobs:
         with:
           node-version: 24.x
           cache: 'npm'
-      - run: npm install
+      - run: npm ci
       - run: npx playwright install --with-deps chromium
 
       - name: Start the stack with Flisk (MongoDB in Docker, app as a local process)

@@ -6,7 +6,7 @@ Hackathon Starter
 
 **Live Demo**: [Link](https://hackathon-starter-1.ydftech.com)
 
-[![Deploy to Flisk Ship](https://ship.flisk.si/button.svg)](https://ship.flisk.si/?repo=flisk-sh/hackathon-starter)
+[![Deploy to Flisk Ship](https://ship.flisk.si/button.svg)](https://ship.flisk.si/deploy?url=https://github.com/flisk-sh/hackathon-starter)
 
 Flisk Ship puts this repo on a public URL with its own MongoDB, so there is nothing to install. Sign-in with Google, GitHub and the other providers still needs your API keys, added in the project's Secrets tab.
 

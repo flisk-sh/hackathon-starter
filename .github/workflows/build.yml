@@ -32,6 +32,8 @@ jobs:
           node-version: ${{ matrix.node-version }}
           cache: 'npm'
       - run: npm ci --ignore-scripts
+      # the packages' own scripts stay off; the repository's postinstall applies patches/ and builds the CSS
+      - run: npm run postinstall
       - run: npm run lint-check
       - run: npm run test
 

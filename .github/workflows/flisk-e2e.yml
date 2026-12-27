@@ -29,6 +29,8 @@ jobs:
           node-version: 24.x
           cache: 'npm'
       - run: npm ci --ignore-scripts
+      # the packages' own scripts stay off; the repository's postinstall applies patches/ and builds the CSS
+      - run: npm run postinstall
       - run: npx playwright install --with-deps chromium
 
       - name: Start the stack with Flisk (MongoDB in Docker, app as a local process)

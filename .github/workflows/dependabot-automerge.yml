@@ -97,7 +97,8 @@ jobs:
 
       - name: Install dependencies
         if: ${{ steps.rename-patches.outputs.changed == '1' }}
-        run: npm ci --ignore-scripts
+        # the packages' own scripts stay off; the repository's postinstall applies patches/ and builds the CSS
+        run: npm ci --ignore-scripts && npm run postinstall
 
       - name: Run tests
         if: ${{ steps.rename-patches.outputs.changed == '1' }}
